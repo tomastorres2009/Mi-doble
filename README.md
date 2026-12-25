@@ -11,6 +11,12 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 - Tamaño: unos 44 MB
 - Huella SHA-256: `3e9adfd1bf8625c2dd53a34b54b99c28f12ed12836e4f66dc26136fa05c6a6ca`
 
+## Para computadora (Windows y Linux)
+
+- [⬇ Windows 10/11](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-v42/Mi-Doble-Windows.exe): abre el archivo y se instala sola. Si Windows avisa «protegió su PC», toca «Más información» y «Ejecutar de todas formas».
+- [⬇ Linux .deb](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-v42/Mi-Doble-Linux.deb) (Ubuntu, Debian, Mint) o [AppImage](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-v42/Mi-Doble-Linux.AppImage) (cualquier Linux de 64 bits).
+- Usa una sola instalación por cuenta de WhatsApp: si ya la tienes en el teléfono, no la pongas también en la computadora.
+
 ## Cómo instalarla
 
 1. Toca el enlace de descarga desde el teléfono.
