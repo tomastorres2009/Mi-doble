@@ -9,7 +9,7 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 
 - Versión: **42**
 - Tamaño: unos 44 MB
-- Huella SHA-256: `83e82a2c9ef257afe8daa488421c4e6f200101ac914d275bb7a5fb3df157c8a5`
+- Huella SHA-256: `3e9adfd1bf8625c2dd53a34b54b99c28f12ed12836e4f66dc26136fa05c6a6ca`
 
 ## Cómo instalarla
 
