@@ -5,16 +5,16 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 
 ## Descargar
 
-**[⬇ Descargar Mi Doble 42 (APK para Android)](https://github.com/tomastorres2009/mi-doble/raw/main/mi-doble.apk)**
+**[⬇ Descargar Mi Doble 43 (APK para Android)](https://github.com/tomastorres2009/mi-doble/raw/main/mi-doble.apk)**
 
-- Versión: **42**
+- Versión: **43**
 - Tamaño: unos 44 MB
-- Huella SHA-256: `3e9adfd1bf8625c2dd53a34b54b99c28f12ed12836e4f66dc26136fa05c6a6ca`
+- Huella SHA-256: `17bd659c9643181937b5ddb7a89647cd141567fed7c6c0caa6fabfdd1d541ccc`
 
 ## Para computadora (Windows y Linux)
 
-- [⬇ Windows 10/11](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-v42/Mi-Doble-Windows.exe): abre el archivo y se instala sola. Si Windows avisa «protegió su PC», toca «Más información» y «Ejecutar de todas formas».
-- [⬇ Linux .deb](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-v42/Mi-Doble-Linux.deb) (Ubuntu, Debian, Mint) o [AppImage](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-v42/Mi-Doble-Linux.AppImage) (cualquier Linux de 64 bits).
+- [⬇ Windows 10/11](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-pc/Mi-Doble-Windows.exe): abre el archivo y se instala sola. Si Windows avisa «protegió su PC», toca «Más información» y «Ejecutar de todas formas».
+- [⬇ Linux .deb](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-pc/Mi-Doble-Linux.deb) (Ubuntu, Debian, Mint) o [AppImage](https://github.com/tomastorres2009/prueva/releases/download/mi-doble-pc/Mi-Doble-Linux.AppImage) (cualquier Linux de 64 bits).
 - Usa una sola instalación por cuenta de WhatsApp: si ya la tienes en el teléfono, no la pongas también en la computadora.
 
 ## Cómo instalarla
@@ -22,6 +22,11 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 1. Toca el enlace de descarga desde el teléfono.
 2. Abre el archivo descargado. Si Android lo pide, permite instalar apps de esta fuente.
 3. Abre Mi Doble, acepta los términos y entra con tu código.
+
+## Novedades de la versión 43
+
+- **Estados:** ves los estados de tus contactos en la pestaña «Chats», sin que les aparezca que los viste. Se guardan solo en tu teléfono y se borran solos a las 24 horas (o antes si la persona lo borra). Se apaga en Ajustes, «Estados».
+- Términos y condiciones versión 5.
 
 ## Novedades de la versión 42
 
