@@ -5,11 +5,11 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 
 ## Descargar
 
-**[⬇ Descargar Mi Doble 43 (APK para Android)](https://github.com/tomastorres2009/mi-doble/raw/main/mi-doble.apk)**
+**[⬇ Descargar Mi Doble 44 (APK para Android)](https://github.com/tomastorres2009/mi-doble/raw/main/mi-doble.apk)**
 
-- Versión: **43**
+- Versión: **44**
 - Tamaño: unos 44 MB
-- Huella SHA-256: `17bd659c9643181937b5ddb7a89647cd141567fed7c6c0caa6fabfdd1d541ccc`
+- Huella SHA-256: `7fed7ecbda72d625485d85fb0c63910bee9f75268db4a16aee33de724f4b32aa`
 
 ## Para computadora (Windows y Linux)
 
@@ -22,6 +22,11 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 1. Toca el enlace de descarga desde el teléfono.
 2. Abre el archivo descargado. Si Android lo pide, permite instalar apps de esta fuente.
 3. Abre Mi Doble, acepta los términos y entra con tu código.
+
+## Novedades de la versión 44
+
+- **Conversa como una persona:** ya no te devuelve tu misma pregunta («nada y tú?» → «nada y tu?»), contesta todo lo que le preguntaste aunque mandes varios mensajes seguidos y no deja una pregunta sin contestar.
+- **Cita mensajes como en WhatsApp:** sabe a qué mensaje le respondiste y, cuando ayuda a que se entienda, responde citando el tuyo.
 
 ## Novedades de la versión 43
 
