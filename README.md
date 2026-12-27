@@ -5,11 +5,11 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 
 ## Descargar
 
-**[⬇ Descargar Mi Doble 44 (APK para Android)](https://github.com/tomastorres2009/mi-doble/raw/main/mi-doble.apk)**
+**[⬇ Descargar Mi Doble 45 (APK para Android)](https://github.com/tomastorres2009/mi-doble/raw/main/mi-doble.apk)**
 
-- Versión: **44**
+- Versión: **45**
 - Tamaño: unos 44 MB
-- Huella SHA-256: `7fed7ecbda72d625485d85fb0c63910bee9f75268db4a16aee33de724f4b32aa`
+- Huella SHA-256: `6dced9de5e8f9861307d79f95701102df5b612e37e5ed77a9eaa2e92d9945a21`
 
 ## Para computadora (Windows y Linux)
 
@@ -22,6 +22,11 @@ Creada por **Tomás Torres**, con permiso de Nexus, desarrollador de [Frecuencia
 1. Toca el enlace de descarga desde el teléfono.
 2. Abre el archivo descargado. Si Android lo pide, permite instalar apps de esta fuente.
 3. Abre Mi Doble, acepta los términos y entra con tu código.
+
+## Novedades de la versión 45
+
+- **Programar un mensaje para todos tus contactos:** con fecha y hora, desde «Más» o pidiéndoselo en Entrenar. Se ve y se cancela en «Mensajes programados».
+- **Estados:** los que llegan cerrados (sin la llave del contacto) ya no se pierden en silencio. En «Estados» ves cuántos llegaron, cuántos llegaron cerrados y qué hacer; aparecen solos cuando WhatsApp los reenvía.
 
 ## Novedades de la versión 44
 
